@@ -1,0 +1,72 @@
+
+@startuml
+left to right direction
+
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam actorStyle awesome
+
+skinparam usecase {
+    BackgroundColor #EAF2F8
+    BorderColor #2874A6
+    ArrowColor #34495E
+}
+
+skinparam rectangle {
+    BorderColor #1F4E79
+    FontColor #1F4E79
+}
+
+title CampusFix - Use Case Diagram
+
+' Actors
+actor Student
+actor Staff
+actor "Maintenance Personnel" as Maintenance
+actor "University Management" as Management
+
+' System boundary and use cases
+rectangle "CampusFix System" {
+
+    usecase "Report Facility Problem" as UC1
+    usecase "Review Maintenance Request" as UC2
+    usecase "Prioritize Maintenance Request" as UC3
+    usecase "Assign Maintenance Request" as UC4
+    usecase "View Maintenance Requests" as UC5
+    usecase "Update Request Status" as UC6
+    usecase "Record Problem Resolution" as UC7
+    usecase "Close Maintenance Request" as UC8
+    usecase "Track Unresolved Requests" as UC9
+    usecase "Track Request Waiting Time" as UC10
+    usecase "Identify Urgent Problems" as UC11
+    usecase "Identify Recurring Problems" as UC12
+    usecase "Monitor Response Times" as UC13
+}
+
+' Student interactions
+Student -- UC1
+Student -- UC5
+
+' Staff interactions
+Staff -- UC1
+Staff -- UC5
+
+' Maintenance personnel interactions
+Maintenance -- UC2
+Maintenance -- UC3
+Maintenance -- UC4
+Maintenance -- UC5
+Maintenance -- UC6
+Maintenance -- UC7
+Maintenance -- UC8
+
+' University management interactions
+Management -- UC5
+Management -- UC9
+Management -- UC10
+Management -- UC11
+Management -- UC12
+Management -- UC13
+
+@enduml
