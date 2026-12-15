@@ -58,7 +58,7 @@ File:
 - [x] Week 1 — Problem Statement
 - [x] Week 2 — Process Model Justification
 - [x] Week 3 — SRS Draft
-- [ ] Week 4
+- [x] Week 4 — Use Case Model
 - [ ] Week 5
 - [ ] Week 6
 - [ ] Week 7
